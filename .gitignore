@@ -1,0 +1,14 @@
+*.o
+*.a
+*.so
+*.so.[0-9]*
+
+# libsextant, libquill: see their own .gitignore
+
+# the progress of the engines: a working list, not versioned
+ROADMAP-documentos.md
+
+# the tool of make compile_commands, and what it makes
+tools/compdb
+compile_commands.json
+compile_commands.json.new
